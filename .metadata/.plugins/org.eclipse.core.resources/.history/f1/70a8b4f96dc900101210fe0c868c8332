@@ -1,0 +1,14 @@
+package application;
+
+import dominio.Pessoa;
+
+public class Program {
+
+	public static void main(String[] args) {
+		
+		
+		Pessoa p1 = new Pessoa("Vinicius", 1, "vinicius@gmail.com");
+
+	}
+
+}

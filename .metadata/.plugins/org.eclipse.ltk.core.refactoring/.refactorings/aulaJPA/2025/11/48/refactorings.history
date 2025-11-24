@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 2 packages to &apos;aulajpamavem/src/main/java&apos;&#x0D;&#x0A;- Original project: &apos;aulaJPA&apos;&#x0D;&#x0A;- Destination element: &apos;aulajpamavem/src/main/java&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     aulaJPA/src/application&#x0D;&#x0A;     aulaJPA/src/dominio" description="Copy packages" destination="=aulajpamavem/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/" element1="/src&lt;application" element2="/src&lt;dominio" flags="589830" fragments="2" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1764015969337" version="1.0"/>
+</session>
